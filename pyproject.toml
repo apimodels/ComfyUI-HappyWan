@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-happywan"
+description = "Zero-dependency ComfyUI custom nodes for Alibaba HappyWan (Wan 4.0 GA): 2-45s single-pass native audio video, First/Last-Frame-Only control, 70-asset omni-reference (@Image1/@Video1/@Audio1), and 1080P localized video edit/extend."
+version = "1.0.0"
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/apimodels/ComfyUI-HappyWan"
+Documentation = "https://apimodels.app/happywan-guide"
+Homepage = "https://apimodels.app/models/happywan"
+
+[tool.comfy]
+PublisherId = "apimodels"
+DisplayName = "ComfyUI-HappyWan (Wan 4.0 45s Video & 1080P Edit)"
+Icon = "https://apimodels.app/icon.png"

@@ -1,0 +1,40 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "HappyWanVideoEdit1080P",
+      "pos": [140, 140],
+      "size": [480, 360],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        { "name": "video_url", "type": "STRING", "links": null },
+        { "name": "local_mp4_path", "type": "STRING", "links": null },
+        { "name": "last_frame_url", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": null }
+      ],
+      "properties": { "Node name for S&R": "HappyWanVideoEdit1080P" },
+      "widgets_values": [
+        "edit",
+        "https://example.com/source_1080p.mp4",
+        "Based on @Video1, replace the main character with @Image1 and change background signage to snow-covered neon street; keep @Video1 original camera tracking, pacing, and ambient footsteps unchanged.",
+        "happywan-prime",
+        "1080p",
+        15,
+        "https://example.com/character_sheet.png",
+        "",
+        true
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "info": "HappyWan 1080P localized video edit workflow (locks duration=-1 and aspect_ratio=adaptive automatically)"
+  },
+  "version": 0.4
+}

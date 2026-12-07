@@ -1,0 +1,39 @@
+{
+  "last_node_id": 2,
+  "last_link_id": 1,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "HappyWanTextToVideo",
+      "pos": [120, 140],
+      "size": [460, 340],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "outputs": [
+        { "name": "video_url", "type": "STRING", "links": [1] },
+        { "name": "local_mp4_path", "type": "STRING", "links": null },
+        { "name": "last_frame_url", "type": "STRING", "links": null },
+        { "name": "task_id", "type": "STRING", "links": null }
+      ],
+      "properties": { "Node name for S&R": "HappyWanTextToVideo" },
+      "widgets_values": [
+        "Global Style: 21:9 anamorphic cinema, rain-wet neon reflections, 24fps natural motion blur.\nShot 1 (0-10s): Medium tracking dolly; a detective folds an umbrella under a cafe awning, {rain hitting canvas and umbrella click}.\nShot 2 (10-22s): Cut to warm interior close-up as the door opens, {brass shop bell chime and upright piano}; she says 「Glad you waited — traffic on the bridge never moved.」\nShot 3 (22-35s): Two-shot across polished oak counter as steaming coffee arrives and camera pulls back.",
+        "happywan",
+        35,
+        "720p",
+        "21:9",
+        true,
+        "",
+        true
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "info": "HappyWan (Alibaba Wan 4.0 GA) 35-second multi-cut native-audio ComfyUI workflow powered by https://apimodels.app/models/happywan"
+  },
+  "version": 0.4
+}
