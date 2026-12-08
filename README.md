@@ -44,8 +44,8 @@ git clone https://github.com/apimodels/ComfyUI-HappyWan.git
 
 | Tier (`model`) | 480P | 720P | 1080P | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **`happywan` (Standard)** | **$0.0625 / s** | **$0.125 / s** | **$0.25 / s** | Input reference video billed at the same per-second rate |
-| **`happywan-prime` (Prime)** | **$0.0971 / s** out<br>($0.0583/s ref video in) | **$0.20 / s** out<br>($0.12/s ref video in) | **$0.40 / s** out<br>($0.24/s ref video in) | High-throughput priority queue + lower input reference video rate |
+| **`happywan` (Standard)** | **$0.05 / s** | **$0.10 / s** | **$0.20 / s** | Input reference video billed at the same per-second rate |
+| **`happywan-prime` (Prime)** | **$0.0816 / s** out<br>($0.049/s ref video in) | **$0.168 / s** out<br>($0.1008/s ref video in) | **$0.336 / s** out<br>($0.2016/s ref video in) | High-throughput priority queue + lower input reference video rate |
 
 ---
 
