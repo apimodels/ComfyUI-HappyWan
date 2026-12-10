@@ -42,15 +42,18 @@ git clone https://github.com/apimodels/ComfyUI-HappyWan.git
 
 ## Verified GA Per-Second Pricing (`$0.00` on Failed Tasks)
 
-| Tier (`model`) | 480P | 720P | 1080P | Notes |
+> **Limited-Time 10% Off Official Price (until `2026-12-14 00:00 UTC`):** Both `happywan` Standard (`$0.045 / $0.09 / $0.18 per s`) and `happywan-prime` Prime (`$0.07344 / $0.1512 / $0.3024 per s` out) automatically settle at **90% of the official GA rates below**!
+
+| Tier (`model`) | 480P (10% Off -> Dec 14 / Regular GA) | 720P (10% Off -> Dec 14 / Regular GA) | 1080P (10% Off -> Dec 14 / Regular GA) | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **`happywan` (Standard)** | **$0.05 / s** | **$0.10 / s** | **$0.20 / s** | Input reference video billed at the same per-second rate |
-| **`happywan-prime` (Prime)** | **$0.0816 / s** out<br>($0.049/s ref video in) | **$0.168 / s** out<br>($0.1008/s ref video in) | **$0.336 / s** out<br>($0.2016/s ref video in) | High-throughput priority queue + lower input reference video rate |
+| **`happywan` (Standard)** | **$0.045 / s** ($0.05/s GA) | **$0.09 / s** ($0.10/s GA) | **$0.18 / s** ($0.20/s GA) | Input reference video billed at the same per-second rate |
+| **`happywan-prime` (Prime)** | **$0.07344 / s** ($0.0816/s GA)<br>($0.0441/s promo · $0.049/s GA ref video) | **$0.1512 / s** ($0.168/s GA)<br>($0.09072/s promo · $0.1008/s GA ref video) | **$0.3024 / s** ($0.336/s GA)<br>($0.18144/s promo · $0.2016/s GA ref video) | High-throughput priority queue + 40% lower input reference video rate |
 
 ---
 
 ## Related Resources
 
+- **Zero-Code Creator MCP Studio & Cloud Character/Voice Asset Kit**: [apimodels.app/mcp](https://apimodels.app/mcp)
 - **Official HappyWan Usage & Prompting Guide**: [apimodels.app/happywan-guide](https://apimodels.app/happywan-guide)
 - **184 Real HappyWan Prompts & Video Gallery**: [apimodels.app/happywan-prompts](https://apimodels.app/happywan-prompts)
 - **HappyWan vs. Seedance 2.5 Benchmark**: [apimodels.app/happywan-vs-seedance-2-5](https://apimodels.app/happywan-vs-seedance-2-5)
