@@ -2,6 +2,8 @@
 
 [English README](./README.md) · [HappyWan 官方提示词完整指南](https://apimodels.app/zh/happywan-guide) · [API 接口文档](https://apimodels.app/zh/docs/happywan) · [免 Key 中文在线工作台](https://happywan4.video/zh)
 
+> **想一个包用上全部模型？** 安装 [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS)：APIMODELS 的全部图片和视频模型（包括 HappyWan）都在一个下拉框里。本包继续保留，提供 HappyWan 的专用节点。
+
 零第三方依赖的 **ComfyUI 自定义节点包**，用于在本地或云端 ComfyUI 画布中直接调用阿里正式版 **HappyWan（Wan 4.0：`happywan` 标准档与 `happywan-prime` 高速档）**，支持 **单次 2–45 秒原生有声视频直出**、**单尾帧商品落版**、**最多 70 个多模态参考素材 `@` 绑定** 以及 **最高 1080P 局部视频编辑与续写**（本地显卡 0 显存占用）。
 
 > **HappyWan 开源本地权重了吗？**
@@ -29,3 +31,7 @@ git clone https://github.com/apimodels/ComfyUI-HappyWan.git
 ```
 
 密钥配置支持三种方式：设置环境变量 `APIMODELS_API_KEY`、运行 `npx -y apimodels-mcp login` 浏览器一键授权（自动读取 `~/.apimodels/credentials.json`），或直接粘贴在节点的 `api_key` 输入框内。
+
+## 网络说明：国内不开代理也能用（v1.0.1 起）
+
+每个请求都会自动重试；主线路 `api.apimodels.app` 没有回应时，节点会自己改走备用线路 `apimodels.app` 和 `cn.apimodels.app`，下载结果文件也一样。同一个任务不会被重复提交，也不会重复扣费。不需要任何设置，升级到 v1.0.1 即可。

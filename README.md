@@ -2,6 +2,8 @@
 
 [简体中文说明](./README.zh-CN.md) · [HappyWan Prompting Guide](https://apimodels.app/happywan-guide) · [API Docs](https://apimodels.app/docs/happywan) · [No-Code Browser Studio](https://happywan4.video)
 
+> **One pack for every model:** [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS) puts all APIMODELS image and video models, HappyWan included, behind one model dropdown. Install that one if you use more than one model; this pack stays for its HappyWan-specific nodes.
+
 Zero-dependency **ComfyUI custom nodes** for Alibaba's **HappyWan** (**Wan 4.0** general availability: `happywan` Standard & `happywan-prime` Prime) — bringing **2–45 second single-pass native-audio video**, **Last-Frame-Only packshot reveals**, **70-asset multimodal `@`-binding**, and **1080P localized video editing** directly into any local or cloud ComfyUI canvas with **0 GB local VRAM overhead**.
 
 > **Is HappyWan open-source (local `.safetensors` weights)?**
@@ -39,6 +41,10 @@ git clone https://github.com/apimodels/ComfyUI-HappyWan.git
 3. **Node widget**: paste your `sk_...` key from [apimodels.app/console/api-keys](https://apimodels.app/console/api-keys) into the `api_key` input on any node.
 
 ---
+
+## Networks where the API is hard to reach, e.g. mainland China without a VPN (v1.0.1+)
+
+Every request is retried, and when `api.apimodels.app` does not answer, the nodes switch by themselves to our backup addresses `apimodels.app` and `cn.apimodels.app`; result downloads do the same. A generation is never submitted, or charged, twice. Nothing to set up: update to v1.0.1.
 
 ## Verified GA Per-Second Pricing (`$0.00` on Failed Tasks)
 

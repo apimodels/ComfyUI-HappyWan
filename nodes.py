@@ -17,10 +17,15 @@ import os
 import sys
 import tempfile
 import time
-import urllib.error
-import urllib.request
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
+
+try:
+    from . import apimodels_net as net
+except ImportError:  # nodes.py run on its own (self-test)
+    import apimodels_net as net  # type: ignore
+
+USER_AGENT = "ComfyUI-HappyWan/1.0.1"
 
 DEFAULT_ENDPOINT = "https://api.apimodels.app/v1/video/generations"
 MODELS = ["happywan", "happywan-prime"]
@@ -99,22 +104,8 @@ def _submit_and_poll(
     download_mp4: bool = True,
 ) -> Tuple[str, str, str, str]:
     validate_happywan_request(body)
-    req = urllib.request.Request(
-        endpoint,
-        data=json.dumps(body).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "ComfyUI-HappyWan/1.0.0",
-        },
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            created = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"HappyWan submit HTTP {exc.code}: {detail}") from exc
+    # Retries, the backup addresses and "never submit the same generation twice" are in apimodels_net.py.
+    created = net.submit(endpoint, api_key, body, USER_AGENT)
 
     data = created.get("data") or created
     task_id = str(data.get("taskId") or data.get("task_id") or "")
@@ -126,12 +117,7 @@ def _submit_and_poll(
     last_frame_url = ""
     while time.time() < deadline:
         time.sleep(poll_interval_sec)
-        poll_req = urllib.request.Request(
-            f"{endpoint}?task_id={task_id}",
-            headers={"Authorization": f"Bearer {api_key}", "User-Agent": "ComfyUI-HappyWan/1.0.0"},
-        )
-        with urllib.request.urlopen(poll_req, timeout=30) as resp:
-            polled = json.loads(resp.read().decode("utf-8"))
+        polled = net.get_json(f"{endpoint}?task_id={task_id}", api_key, USER_AGENT, patience=180)
         pdata = polled.get("data") or polled
         state = str(pdata.get("state") or pdata.get("status") or "").lower()
         if state in ("completed", "succeeded"):
@@ -147,7 +133,7 @@ def _submit_and_poll(
     local_path = ""
     if download_mp4 and video_url:
         target = _output_dir() / f"happywan_{task_id}.mp4"
-        urllib.request.urlretrieve(video_url, str(target))
+        net.download(video_url, USER_AGENT, timeout=120, to_path=str(target))
         local_path = str(target)
 
     return (video_url, local_path, last_frame_url, task_id)
