@@ -1,13 +1,13 @@
 # ComfyUI-HappyWan — Alibaba HappyWan (Wan 4.0) 45s Video, 70-Asset Reference & 1080P Edit Nodes
 
-[简体中文说明](./README.zh-CN.md) · [HappyWan Prompting Guide](https://apimodels.app/happywan-guide) · [API Docs](https://apimodels.app/docs/happywan) · [No-Code Browser Studio](https://happywan4.video)
+[简体中文说明](./README.zh-CN.md) · [HappyWan Prompting Guide](https://apimodels.app/happywan-guide) · [API Docs](https://apimodels.app/docs/happywan) · [Web Playground](https://apimodels.app/models/happywan)
 
 > **One pack for every model:** [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS) puts all APIMODELS image and video models, HappyWan included, behind one model dropdown. Install that one if you use more than one model; this pack stays for its HappyWan-specific nodes.
 
 Zero-dependency **ComfyUI custom nodes** for Alibaba's **HappyWan** (**Wan 4.0** general availability: `happywan` Standard & `happywan-prime` Prime) — bringing **2–45 second single-pass native-audio video**, **Last-Frame-Only packshot reveals**, **70-asset multimodal `@`-binding**, and **1080P localized video editing** directly into any local or cloud ComfyUI canvas with **0 GB local VRAM overhead**.
 
 > **Is HappyWan open-source (local `.safetensors` weights)?**
-> Unlike Wan 2.1 / Wan 2.2, Alibaba's commercial **HappyWan (Wan 4.0)** model has **closed weights** and cannot run offline on a local 24 GB GPU. `ComfyUI-HappyWan` connects ComfyUI directly to the permanent GA `happywan` and `happywan-prime` endpoints on [APIMODELS (`apimodels.app`)](https://apimodels.app/models/happywan) (`$0.00` charged on failed tasks, no enterprise cloud KYB required). Prefer a zero-install browser UI with 75 welcome credits? Open [happywan4.video](https://happywan4.video) (or [happywan4.video/zh](https://happywan4.video/zh)).
+> Unlike Wan 2.1 / Wan 2.2, Alibaba's commercial **HappyWan (Wan 4.0)** model has **closed weights** and cannot run offline on a local 24 GB GPU. `ComfyUI-HappyWan` connects ComfyUI directly to the permanent GA `happywan` and `happywan-prime` endpoints on [APIMODELS (`apimodels.app`)](https://apimodels.app/models/happywan) (`$0.00` charged on failed tasks, no enterprise cloud KYB required). Prefer a zero-install browser UI? Open the [7-mode HappyWan Playground on apimodels.app](https://apimodels.app/models/happywan).
 
 ---
 
@@ -65,4 +65,4 @@ Every request is retried, and when `api.apimodels.app` does not answer, the node
 - **HappyWan vs. Seedance 2.5 Benchmark**: [apimodels.app/happywan-vs-seedance-2-5](https://apimodels.app/happywan-vs-seedance-2-5)
 - **Python & TypeScript SDK / CLI**: [github.com/apimodels/happywan-sdk](https://github.com/apimodels/happywan-sdk)
 - **Claude Code & Cursor MCP Server**: [apimodels.app/docs/mcp](https://apimodels.app/docs/mcp)
-- **Browser Video Studio (75 Welcome Credits)**: [happywan4.video](https://happywan4.video) · [中文工作台 happywan4.video/zh](https://happywan4.video/zh)
+- **7-Mode Web Playground**: [apimodels.app/models/happywan](https://apimodels.app/models/happywan)

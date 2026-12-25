@@ -1,13 +1,13 @@
 # ComfyUI-HappyWan — 阿里 HappyWan（Wan 4.0）45 秒有声视频、70 参考锁脸与 1080P 局部编辑节点
 
-[English README](./README.md) · [HappyWan 官方提示词完整指南](https://apimodels.app/zh/happywan-guide) · [API 接口文档](https://apimodels.app/zh/docs/happywan) · [免 Key 中文在线工作台](https://happywan4.video/zh)
+[English README](./README.md) · [HappyWan 官方提示词完整指南](https://apimodels.app/zh/happywan-guide) · [API 接口文档](https://apimodels.app/zh/docs/happywan) · [网页在线试跑](https://apimodels.app/zh/models/happywan)
 
 > **想一个包用上全部模型？** 安装 [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS)：APIMODELS 的全部图片和视频模型（包括 HappyWan）都在一个下拉框里。本包继续保留，提供 HappyWan 的专用节点。
 
 零第三方依赖的 **ComfyUI 自定义节点包**，用于在本地或云端 ComfyUI 画布中直接调用阿里正式版 **HappyWan（Wan 4.0：`happywan` 标准档与 `happywan-prime` 高速档）**，支持 **单次 2–45 秒原生有声视频直出**、**单尾帧商品落版**、**最多 70 个多模态参考素材 `@` 绑定** 以及 **最高 1080P 局部视频编辑与续写**（本地显卡 0 显存占用）。
 
 > **HappyWan 开源本地权重了吗？**
-> 与开源的 Wan 2.1 / 2.2 不同，阿里商业旗舰 **HappyWan（Wan 4.0）** 目前未开源 `.safetensors` 权重，无法离线跑在本地显卡上。`ComfyUI-HappyWan` 通过面向创作者与开发者的多模态创作工作台 [APIMODELS (`apimodels.app`)](https://apimodels.app/zh/models/happywan) 直连永久正式版模型（免企业实名认证，失败任务 `$0.00` 不扣费；**至 2026-12-14 00:00 UTC 享限时官方 9 折：标准档 `$0.045 / $0.09 / $0.18 每秒`，Prime 高速档同步 9 折**）。如果你不想装 ComfyUI，也可直接打开 [apimodels.app 7 模式全功能网页工作台](https://apimodels.app/zh/models/happywan)、[MCP 创作室 `/zh/mcp`（含云端角色与音色资产库）](https://apimodels.app/zh/mcp) 或 [happywan4.video/zh](https://happywan4.video/zh)。
+> 与开源的 Wan 2.1 / 2.2 不同，阿里商业旗舰 **HappyWan（Wan 4.0）** 目前未开源 `.safetensors` 权重，无法离线跑在本地显卡上。`ComfyUI-HappyWan` 通过面向创作者与开发者的多模态创作工作台 [APIMODELS (`apimodels.app`)](https://apimodels.app/zh/models/happywan) 直连永久正式版模型（免企业实名认证，失败任务 `$0.00` 不扣费；**至 2026-12-14 00:00 UTC 享限时官方 9 折：标准档 `$0.045 / $0.09 / $0.18 每秒`，Prime 高速档同步 9 折**）。如果你不想装 ComfyUI，也可直接打开 [apimodels.app 7 模式全功能网页工作台](https://apimodels.app/zh/models/happywan) 或 [MCP 创作室 `/zh/mcp`（含云端角色与音色资产库）](https://apimodels.app/zh/mcp)。
 
 ---
 

@@ -7,7 +7,7 @@ Supports:
   3. HappyWanOmniReference70   (Up to 70 multimodal assets: 50 images + 10 videos + 10 audios)
   4. HappyWanVideoEdit1080P    (1080P localized video editing & video-only extension)
 
-Powered by APIMODELS (https://apimodels.app/models/happywan) | No-code browser studio: https://happywan4.video
+Powered by APIMODELS (https://apimodels.app/models/happywan)
 """
 
 from __future__ import annotations
